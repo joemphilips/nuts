@@ -45,6 +45,7 @@ Wallets and mints `MUST` implement all mandatory specs and `CAN` implement optio
 | [27][27]                           | Nostr Mint Backup                                   | [Cashu.me][cashume], [cdk]                                                     | -                                                |
 | [28][28]                           | Pay to Blinded Key (P2BK)                           | [cdk], [cashu-ts][ts]                                                          | -                                                |
 | [29][29]                           | Batched Mint                                        | -                                                                              | -                                                |
+| [30][30]                           | Payment Method: Onchain                             | [cdk], [cashu-ts][ts], [Cashu.me][cashume]                                     | [cdk-mintd]                                      |
 | [CTF][CTF]                         | Conditional Token Framework                         | [cdk (fork)][cdk-ctf-exchange]                                                 | [cdk-mintd (fork)][cdk-ctf-exchange]             |
 | [CTF-split-merge][CTF-split-merge] | Conditional Token Convert (Split, Merge, Recombine) | [cdk (fork)][cdk-ctf-exchange]                                                 | [cdk-mintd (fork)][cdk-ctf-exchange]             |
 | [CTF-settle][CTF-settle]           | Multi-Party Atomic Settlement                       | [cdk (fork)][cdk-ctf-exchange]                                                 | [cdk-mintd (fork)][cdk-ctf-exchange]             |
@@ -107,6 +108,7 @@ Wallets and mints `MUST` implement all mandatory specs and `CAN` implement optio
 [27]: 27.md
 [28]: 28.md
 [29]: 29.md
+[30]: 30.md
 [CTF]: CTF.md
 [CTF-split-merge]: CTF-split-merge.md
 [CTF-settle]: CTF-settle.md
